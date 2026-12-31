@@ -1,97 +1,87 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Blake;Software+Engineer;AI+%2F+ML+Developer;System+Architect" alt="Typing SVG" />
+
+```text
+┌──────────────────────────────────────────────────────────────────────────────┐
+│  blake@fullerton:~$ whoami                                                   │
+│                                                                              │
+│                 .-''''-.            BLAKE FULLERTON                          │
+│               .'  .--.  '.          AI · INFERENCE · MECHINTERP              │
+│              /   /    \   \                                                │
+│             ;   |  ◉  ◉ |   ;         ┌──────────────────────────────┐       │
+│             |   |   ▿   |   |         │ solving hard problems        │       │
+│             ;    \ '--' /    ;         │ one layer at a time           │       │
+│              \    '----'    /          └──────────────────────────────┘       │
+│               '.          .'                                                 │
+│                 '-.____.-'            status: exploring                      │
+│                                                                              │
+│  blake@fullerton:~$ echo $MISSION                                            │
+│  make intelligent systems easier to understand, faster to run, and fun to    │
+│  take apart.                                                                 │
+└──────────────────────────────────────────────────────────────────────────────┘
+```
+
+<a href="https://blakefullerton.com">website</a> ·
+<a href="https://www.linkedin.com/in/blakefullerton/">linkedin</a> ·
+<a href="mailto:fullerton199@gmail.com">email</a>
+
 </div>
 
-<h3 align="center">Building intelligent systems and modernizing enterprise applications</h3>
+## `~/currently`
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=blaketylerfullerton&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
+```console
+$ ps aux | grep blake
 
----
+blake   1001  82.4  studying transformers, inference & mechanistic interpretability
+blake   1002  64.1  building tools that make model internals visible
+blake   1003  41.7  optimizing the path from idea → working system
+```
 
-### What I'm Working On
+I spend my time at the boundary between **AI research and practical systems**:
+understanding what models are doing, making inference run better, and turning
+hard technical ideas into things people can actually inspect and use.
 
-- **AI & Full-Stack Applications**: Designing and shipping end-to-end AI-powered full-stack apps, from frontend UX to backend services and model integration
-- **AI Agent Development**: Building intelligent agents with LangChain and NVIDIA Nemotron models
-- **MCP Servers**: Creating Model Context Protocol integrations for enhanced AI capabilities
-- **Hardware Optimization**: Running ML workloads on local DGX Spark (GB10)
+## `~/projects`
 
-###  Areas of Expertise
+| project | what it does |
+| --- | --- |
+| [IntelligenceTerminal](https://github.com/blaketylerfullerton/IntelligenceTerminal) | An ambient observatory for neural visualizations, compute telemetry, and markets |
+| [MechLens](https://github.com/blaketylerfullerton/mechlens) | A full-stack mechanistic interpretability tool for tracing model behavior |
+| [gollama](https://github.com/blaketylerfullerton/gollama) | A zero-dependency Go inference engine built to learn how transformers work |
 
-Web Development     → Typescript, NextJS, React, Blazor
- AI/ML              → LangChain, NVIDIA Nemotron, Agentic Development
- Database          → SQL Server, Postgres, Stored Procedures, Query Optimization
- Architecture       → Enterprise Systems, Legacy Modernization
- Hardware           → DGX Spark, GPU Optimization, Edge AI
+## `~/toolbox`
 
-### Tech Stack
+```text
+languages     Go · Python · TypeScript · SQL
+systems       inference · GPUs · APIs · distributed thinking
+interests     mechanistic interpretability · local AI · agentic systems
+hardware      DGX Spark · whatever makes the experiment interesting
+```
 
-<p align="left">
-<!-- Languages -->
+## `~/principles`
 
-<a href="https://www.python.org" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-</a>
+```console
+$ cat principles.txt
 
-<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-</a>
+01  build the small version
+02  measure the thing
+03  look inside the black box
+04  keep the useful weirdness
+05  ship what you learned
+```
 
-<!-- TypeScript -->
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-</a>
+## `~/connect`
 
-<!-- React -->
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40"/>
-</a>
-  
-  <!-- Web -->
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-  
-  <!-- Tools & Platforms -->
-  <a href="https://www.selenium.dev" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>
-  
-  <!-- AI/ML -->
-  <a href="https://pytorch.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/>
-  </a>
-  <a href="https://www.nvidia.com/en-us/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nvidia/nvidia-original.svg" alt="nvidia" width="40" height="40"/>
-  </a>
-</p>
+If you are working on inference, interpretability, local models, or another
+beautifully difficult problem, I would love to hear about it.
 
- 
-### Let's Connect
+```console
+$ ping blake
+reply: fullerton199@gmail.com
+web:   https://blakefullerton.com
+```
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/blakefullerton/" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-  <a href="mailto:fullerton199@gmail.com">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/google.svg" alt="Email" height="30" width="40" />
-  </a>
-  <a href="https://www.blakefullerton.com" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" alt="Website" height="30" width="40" />
-  </a>
-</p>
+<div align="center">
 
- 
+<sub>built with curiosity · powered by too many terminal windows</sub>
+
+</div>
